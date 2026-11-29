@@ -1,0 +1,3 @@
+Model,Test acc % (mean ± sd),Test F1 (mean ± sd),Time s (mean ± sd)
+SimpleRNN,67.98 ± 12.89,0.6849 ± 0.1344,6.7 ± 1.0
+LSTM,83.33 ± 0.82,0.8246 ± 0.0148,3.4 ± 0.7
