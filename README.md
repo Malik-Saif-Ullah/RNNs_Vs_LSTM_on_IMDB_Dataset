@@ -68,7 +68,7 @@ Improvement challenge: one model and one extra change, chosen by a rule fixed in
 ## Results
 
 <!-- RESULTS:START -->
-_Not generated yet. Run the notebook, copy its `results` folder into this repository, then run `python scripts/update_readme.py`._
+See * [Results](#results) folder.
 <!-- RESULTS:END -->
 
 ## Analysis
