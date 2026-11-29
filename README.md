@@ -68,7 +68,7 @@ Improvement challenge: one model and one extra change, chosen by a rule fixed in
 ## Results
 
 <!-- RESULTS:START -->
-See * [Results](#results) folder.
+See [Results](/results) folder.
 <!-- RESULTS:END -->
 
 ## Analysis
